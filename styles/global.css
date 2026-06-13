@@ -1,0 +1,19 @@
+/* === Global Overrides === */
+.crl-hidden {
+  display: none !important;
+}
+
+/* Scrollbar styling for panel */
+#crl-panel::-webkit-scrollbar {
+  width: 4px;
+}
+#crl-panel::-webkit-scrollbar-track {
+  background: transparent;
+}
+#crl-panel::-webkit-scrollbar-thumb {
+  background: rgba(139,92,246,.2);
+  border-radius: 4px;
+}
+#crl-panel::-webkit-scrollbar-thumb:hover {
+  background: rgba(139,92,246,.4);
+}
